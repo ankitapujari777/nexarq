@@ -1,0 +1,12 @@
+name = "task-manager"
+type = "javascript"
+
+[[d1_databases]]
+binding = "tasks_db"
+database_name = "tasks_db"
+database_id = "b139992f-7f54-4c3a-96f1-c765a4cd9fdff" 
+
+[[kv_namespaces]]
+binding = "USER_PREFS"
+id = "yy3cf3e3cb1a6a4001a0013c7e68114dedy" 
+
